@@ -1,0 +1,35 @@
+🔹 How to Run Git Commands (Experiment 1) 💻
+✅ Step 1: Install Git
+Download Git from official site or install using package manager
+Verify installation:
+git --version
+
+👉 If version shows → Git is installed ✅
+
+✅ Step 2: Create Project Folder
+Create a new folder (example: gitlab)
+Open that folder
+
+👉 Right-click → Open in Terminal / Git Bash
+
+✅ Step 3: Initialize Repository
+git init
+
+👉 Creates a hidden .git folder
+
+✅ Step 4: Create a File
+echo "Hello DevOps" > file1.txt
+✅ Step 5: Check Status
+git status
+✅ Step 6: Add File to Staging
+git add .
+✅ Step 7: Commit Changes
+git commit -m "First commit"
+✅ Step 8: View Log
+git log
+🔹 (Optional) Step 9: Push to GitHub 🌐
+Create repo in GitHub
+Run:
+git remote add origin <repo_link>
+git branch -M main
+git push -u origin main
